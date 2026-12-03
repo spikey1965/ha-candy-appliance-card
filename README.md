@@ -2,13 +2,13 @@
 
 [![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5?logo=homeassistantcommunitystore&logoColor=white)](https://hacs.xyz/docs/faq/custom_repositories/) [![Validate](https://github.com/spikey1965/ha-candy-appliance-card/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/spikey1965/ha-candy-appliance-card/actions/workflows/validate.yml) [![Release](https://img.shields.io/github/v/release/spikey1965/ha-candy-appliance-card?include_prereleases)](https://github.com/spikey1965/ha-candy-appliance-card/releases/latest) [![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/bobgreggr)
 
-A washer and tumble dryer card for **Candy / Haier / Hoover Simply-Fi** machines that use the
-[Candy integration by bigmoby](https://github.com/bigmoby/home-assistant-candy).
+A washer and tumble dryer card for **Candy / Haier / Hoover Simply-Fi** machines that use the [Candy integration by bigmoby](https://github.com/bigmoby/home-assistant-candy). The machine is drawn on the card with a progress ring round the door, the time left on its display, and the laundry turning while it runs. You can start, pause and stop the washer from the card.
 
-The machine is drawn on the card with a progress ring round the door, the time left on its display, and the
-laundry turning while it runs. You can start, pause and stop the washer from the card.
+📖 [Step-by-step guide and live demo](https://mymediabuild.uk/home-assistant-candy-washer-dryer-card/) · ☕ [Buy me a coffee](https://buymeacoffee.com/bobgreggr)
 
-**📖 [Step-by-step guide and live demo](https://mymediabuild.uk/home-assistant-candy-washer-dryer-card/)** · **☕ [Buy me a coffee](https://buymeacoffee.com/bobgreggr)**
+[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=spikey1965&repository=ha-candy-appliance-card&category=plugin)
+
+![Washer and dryer running](images/running.png)
 
 > **Beta.** I don't own a Candy machine. The card is built from the integration's source code and tested against
 > simulated states. If you try it, please [open an issue](../../issues) with your model and what you see.
@@ -16,9 +16,7 @@ laundry turning while it runs. You can start, pause and stop the washer from the
 
 Sister card of the [hOn washer & dryer card](https://github.com/spikey1965/ha-hon-appliance-card) (for machines on the hOn app).
 
-![Washer and dryer running](images/running.png)
-
-## What it shows
+## What it does
 
 - Status: Ready, Running (with the wash phase), Paused, Delayed start, Finished, Error, Off
 - Time left on the machine's display, the end time, and a progress ring round the door
@@ -49,10 +47,12 @@ The first time you use Marketplace, tick **I understand the risks and agree** an
 
 **On a version older than 2026.11?** Marketplace is still called HACS there. Use **Download** in place of Install and **⋮ → Custom repositories** in place of Add from link.
 
-**Manual:** copy `candy-appliance-card.js` to `/config/www/`, then add a dashboard resource
+### By hand
+
+copy `candy-appliance-card.js` to `/config/www/`, then add a dashboard resource
 (Settings → Dashboards → ⋮ → Resources): `/local/candy-appliance-card.js?v=0.2.0`, type **JavaScript module**.
 
-## Use
+## Add the card
 
 ```yaml
 type: custom:candy-appliance-card
@@ -122,8 +122,12 @@ I build and look after this card in my spare time.
 - **Want another brand or integration?** Pull requests are very welcome. I can only test machines I own, so I can't promise to add new ones myself. Use the "Support for another machine" form so all the details are in one place.
 - **Like the card?** A ⭐ on GitHub helps other people find it, and you can [buy me a coffee](https://buymeacoffee.com/bobgreggr) ☕. More free Home Assistant cards and guides at [mymediabuild.uk](https://mymediabuild.uk).
 
-## Credits
+## Thanks
 
 [bigmoby/home-assistant-candy](https://github.com/bigmoby/home-assistant-candy) does all the talking to the machine.
-Card by [My Media Build](https://mymediabuild.uk). MIT licence. If it's useful, you can
+Card by [My Media Build](https://mymediabuild.uk). If it's useful, you can
 [buy me a coffee](https://buymeacoffee.com/bobgreggr).
+
+## Licence
+
+MIT. Not affiliated with or endorsed by Candy, Haier or Hoover.
