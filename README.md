@@ -12,7 +12,7 @@ A washer and tumble dryer card for **Candy / Haier / Hoover Simply-Fi** machines
 
 > **Beta.** I don't own a Candy machine. The card is built from the integration's source code and tested against
 > simulated states. If you try it, please [open an issue](../../issues) with your model and what you see.
-> That's how it gets out of beta.
+> Those reports are what will get it out of beta.
 
 Sister card of the [hOn washer & dryer card](https://github.com/spikey1965/ha-hon-appliance-card) (for machines on the hOn app).
 
@@ -24,7 +24,7 @@ Sister card of the [hOn washer & dryer card](https://github.com/spikey1965/ha-ho
 - **Start**: while the washer is Idle, pick a programme (or tap a favourite) and press Start
 - **Pause** and **Stop** while a cycle runs (Stop asks first)
 - Notes when Remote Control is off, when the machine reports an error, and when the dryer's water tank is full or its filter needs cleaning
-- **In your language:** English, Italiano, Français, Español, Deutsch, Nederlands, Polski and Português (see [Languages](#languages))
+- Text in English, Italiano, Français, Español, Deutsch, Nederlands, Polski and Português (see [Languages](#languages))
 
 ![Picking a programme](images/start.png)
 
@@ -45,11 +45,11 @@ Because it's a beta, Marketplace shows a short code such as `f5fa069` instead of
 
 The first time you use Marketplace, tick **I understand the risks and agree** and click **Continue**.
 
-**On a version older than 2026.11?** Marketplace is still called HACS there. Use **Download** in place of Install and **⋮ → Custom repositories** in place of Add from link.
+On a version older than 2026.11, Marketplace is still called HACS. Use **Download** in place of Install and **⋮ → Custom repositories** in place of Add from link.
 
 ### By hand
 
-copy `candy-appliance-card.js` to `/config/www/`, then add a dashboard resource
+Copy `candy-appliance-card.js` to `/config/www/`, then add a dashboard resource
 (Settings → Dashboards → ⋮ → Resources): `/local/candy-appliance-card.js?v=0.2.0`, type **JavaScript module**.
 
 ## Add the card
@@ -90,7 +90,7 @@ Keys for `entities`: `phase remaining program temp spin fill finish starts estim
 
 ## Languages
 
-The card speaks **English, Italian, French, Spanish, German, Dutch, Polish and Portuguese**. It follows the language in
+The card speaks English, Italian, French, Spanish, German, Dutch, Polish and Portuguese. It follows the language in
 your Home Assistant profile, so there's nothing to set. To pick one for a single card, add `language:`:
 
 ```yaml
@@ -101,8 +101,8 @@ language: it
 
 Any other language shows English. Times follow the language too (24-hour for most of Europe).
 
-- The **status, wash phase and dryness** are translated by the card, because the integration reports them in English.
-- **Programme names** come from your machine, in the language you chose when you set up the integration.
+- The card translates the status, wash phase and dryness itself, because the integration reports them in English.
+- Programme names come from your machine, in the language you chose when you set up the integration.
 - The translations aren't checked by native speakers yet. If something reads oddly, or you'd like your language added,
   please [open an issue](../../issues/new/choose) or send a pull request. All the text is in the `I18N` table near the top of the file.
 
@@ -118,9 +118,9 @@ Any other language shows English. Times follow the language too (24-hour for mos
 
 I build and look after this card in my spare time.
 
-- **Found a bug?** [Open an issue](../../issues/new/choose) and fill in the form. A screenshot and the entity list help a lot.
-- **Want another brand or integration?** Pull requests are very welcome. I can only test machines I own, so I can't promise to add new ones myself. Use the "Support for another machine" form so all the details are in one place.
-- **Like the card?** A ⭐ on GitHub helps other people find it, and you can [buy me a coffee](https://buymeacoffee.com/bobgreggr) ☕. More free Home Assistant cards and guides at [mymediabuild.uk](https://mymediabuild.uk).
+- If you find a bug, [open an issue](../../issues/new/choose) and fill in the form. A screenshot and the entity list help a lot.
+- For another brand or integration, pull requests are very welcome. I can only test machines I own, so I can't promise to add new ones myself. Use the "Support for another machine" form so all the details are in one place.
+- If you like the card, a star on GitHub helps other people find it, and you can [buy me a coffee](https://buymeacoffee.com/bobgreggr). There are more free Home Assistant cards and guides at [mymediabuild.uk](https://mymediabuild.uk).
 
 ## Thanks
 
