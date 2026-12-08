@@ -130,4 +130,4 @@ Card by [My Media Build](https://mymediabuild.uk). If it's useful, you can
 
 ## Licence
 
-MIT. Not affiliated with or endorsed by Candy, Haier or Hoover.
+GPL-3.0-or-later, see [LICENSE](LICENSE). Copyright (C) 2026 My Media Build. Up to and including v0.2.0 it was released under the MIT licence. Not affiliated with or endorsed by Candy, Haier or Hoover.

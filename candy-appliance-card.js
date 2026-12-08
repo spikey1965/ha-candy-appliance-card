@@ -1,6 +1,6 @@
 // Candy appliance card for Home Assistant - washer + tumble dryer via the Candy Simply-Fi integration (bigmoby/home-assistant-candy).
 // By My Media Build: https://mymediabuild.uk  - sister card of the hOn washer/dryer card (github.com/spikey1965/ha-hon-appliance-card)
-// Free and open source, MIT licence. If it's useful, you can buy me a coffee: https://buymeacoffee.com/bobgreggr
+// Free and open source, GPL-3.0-or-later licence. If it's useful, you can buy me a coffee: https://buymeacoffee.com/bobgreggr
 //
 //   type: custom:candy-appliance-card     the machine, with a progress ring round the door, the time on its display, the programme,
 //   entity: sensor.washing_machine        temperature/spin (or dryness) and the end time. Pause and Stop appear while a cycle runs,
